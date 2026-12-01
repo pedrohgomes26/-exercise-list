@@ -1,11 +1,11 @@
 let height = Number(prompt("Insira a altura: "))
 
-let ladder = ""
 
 
 
 for (let i = 0; i < height; i++) {
-
+    let ladder = ""
+    
     for (let j = 0; j < n - i; j++) {
         ladder += " "
     }
