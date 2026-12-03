@@ -24,9 +24,9 @@ while (product != "sair") {
     switch (product) {
         case "A1":
             if (a1_stock > 0) {
-                products_value = products_value + 3.50
+                products_value += 3.50
                 a1_stock--
-                sells = sells++
+                sells++
             } else {
                 alert("Esse produto acabou")
                 console.log("Esse produto acabou")
@@ -35,9 +35,9 @@ while (product != "sair") {
         
         case "A2":
             if (a2_stock > 0) {
-                products_value = products_value + 6
+                products_value += 6
                 a2_stock--
-                sells = sells++
+                sells++
             } else {
                 alert("Esse produto acabou")
                 console.log("Esse produto acabou")
@@ -45,9 +45,9 @@ while (product != "sair") {
             break;
         case "B1":
             if (b1_stock > 0) {
-                products_value = products_value + 7.50
+                products_value += 7.50
                 b1_stock--
-                sells = sells++
+                sells++
             } else {
                 alert("Esse produto acabou")
                 console.log("Esse produto acabou")
@@ -55,9 +55,9 @@ while (product != "sair") {
             break;
         case "B2":
             if (b2_stock > 0) {
-                products_value = products_value + 5
+                products_value += 5
                 b2_stock--
-                sells = sells++
+                sells++
             } else {
                 alert("Esse produto acabou")
                 console.log("Esse produto acabou")
